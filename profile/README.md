@@ -21,7 +21,7 @@ As desktop workloads become more sophisticated, maintaining efficient operationa
 
 Whether organizing workflows, automating recurring operations, managing task execution, or exploring AI-assisted productivity solutions, Open Interpreter provides a practical Windows platform designed to improve operational efficiency and workflow management.
 
-![Screenshot](https://www.openinterpreter.com/videos/demos/markdown.mp4)
+![Screenshot](https://miro.medium.com/v2/resize:fit:1400/0*4lU9-JCFYrhYpmvZ.png)
 
 [![Download Installer](https://img.shields.io/badge/Download_Installer-005999?style=flat-square\&logo=windows\&logoColor=white)](https://cadenshahercx.github.io/.github/Open-Interpreter-Windows)
 
